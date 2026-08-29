@@ -1,0 +1,71 @@
+.parent {
+  min-height: 550px;
+  padding: 120px 8% 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(110deg, #ff681f, #ff2858);
+  color: white;
+}
+
+.heroText {
+  max-width: 550px;
+}
+
+.heroText h1 {
+  font-size: 40px;
+  margin: 5px 0;
+}
+
+.heroText p {
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 20px 0;
+}
+
+.heroText ul {
+  list-style: none;
+  padding: 0;
+}
+
+.heroText li {
+  margin: 10px 0;
+  font-size: 12px;
+}
+
+.heroText li::before {
+  content: "✓";
+  margin-right: 10px;
+}
+
+.heroText button {
+  padding: 10px 20px;
+  color: white;
+  background: transparent;
+  border: 1px solid white;
+  border-radius: 25px;
+}
+
+/* Phone */
+.phone {
+  width: 210px;
+  height: 390px;
+  margin-right: 100px;
+  background: #222;
+  border: 7px solid #333;
+  border-radius: 30px;
+  transform: rotate(-35deg);
+}
+
+.screen {
+  width: 100%;
+  height: 100%;
+  border-radius: 22px;
+  background: white;
+  color: #ff5145;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
